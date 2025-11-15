@@ -1,0 +1,16 @@
+# Ignore Rust build directory
+target/
+
+# Ignore debug symbol files (very large)
+**/*.pdb
+
+# Editor junk
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
